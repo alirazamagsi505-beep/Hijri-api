@@ -2,11 +2,11 @@
   "calendar": "jafria",
   "region": "Pakistan - Fiqh Jafaria",
   "year": 1448,
-  "last_updated": "2026-12-24T04:39:31.468888",
+  "last_updated": "2026-12-25T04:21:11.702586",
   "source": "https://alirazamagisi505-beep.github.io/Hijri-api/",
   "today": {
-    "gregorian": "2026-12-24",
-    "hijri_day": 15,
+    "gregorian": "2026-12-25",
+    "hijri_day": 16,
     "hijri_month": 7,
     "hijri_year": 1448
   },
@@ -313,6 +313,11 @@
     },
     "2026-12-24": {
       "d": 15,
+      "m": 7,
+      "y": 1448
+    },
+    "2026-12-25": {
+      "d": 16,
       "m": 7,
       "y": 1448
     }
